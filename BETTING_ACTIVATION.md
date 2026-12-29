@@ -1,4 +1,4 @@
-# OnlyFights sportsbook transfer
+# Decision MMA sportsbook transfer
 
 Target: DraftKings, with FanDuel offered only when every leg is available there.
 Provider: SharpSports betPlace. This opens a prepared betslip; it never submits a wager.
@@ -14,7 +14,7 @@ Provider: SharpSports betPlace. This opens a prepared betslip; it never submits 
 ## What Allen needs to do
 
 1. Create a SharpSports developer account at https://app.sharpsports.io/ . Start with sandbox/trial access, not a paid commitment.
-2. Request betPlace access and confirmation of UFC market support for DraftKings and FanDuel, iPhone routing, complete multi-fight parlay links, and commercial usage permission for OnlyFights. Ask for a working current-UFC sample and trial pricing. Their advertised betPlace price was $1,750/month at research time; do not assume a free account includes live access.
+2. Request betPlace access and confirmation of UFC market support for DraftKings and FanDuel, iPhone routing, complete multi-fight parlay links, and commercial usage permission for Decision MMA. Ask for a working current-UFC sample and trial pricing. Their advertised betPlace price was $1,750/month at research time; do not assume a free account includes live access.
 3. Supply the issued private API key through an ignored local env file or the owner's hosting-secret settings. Never paste it in a public issue or browser client code. Runtime name: SHARPSPORTS_PRIVATE_KEY. A sandbox key must never be used for live links.
 4. After credentials are connected, verify current API responses, exact fighter/opponent/event matching, required segment conventions, pagination, quotes, and each book's availability. Confirm provider approval and applicable launch-state requirements.
 5. Test on iPhone using a verified sportsbook account. Check exact selections, all legs, final price and account/login return. Do not submit a wager as part of this integration test.
@@ -22,7 +22,7 @@ Provider: SharpSports betPlace. This opens a prepared betslip; it never submits 
 
 ## Inquiry to copy
 
-We are building OnlyFights, a UFC pick and parlay builder. We want betPlace trial access for complete multi-fight UFC moneyline parlays, initially DraftKings with FanDuel as fallback, opened on iPhone. Please confirm current UFC coverage, any leg limits, supported geography and commercial terms, quote freshness, and whether a live trial is available before a subscription. We also need to understand whether UFC method-of-victory, round and fight-total markets can be supported later. Please provide a current UFC test example and the minimum activation requirements.
+We are building Decision MMA, a UFC pick and parlay builder. We want betPlace trial access for complete multi-fight UFC moneyline parlays, initially DraftKings with FanDuel as fallback, opened on iPhone. Please confirm current UFC coverage, any leg limits, supported geography and commercial terms, quote freshness, and whether a live trial is available before a subscription. We also need to understand whether UFC method-of-victory, round and fight-total markets can be supported later. Please provide a current UFC test example and the minimum activation requirements.
 
 ## Verification and limits
 
