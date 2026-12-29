@@ -1,6 +1,10 @@
-# OnlyFights
+# Decision MMA
 
-MMA picks, parlays, social cards and fight research, with a web app and native iPhone client.
+MMA picks, parlays, shareable fight cards and fight research.
+
+**[Visit Decision MMA](https://decisionmma.com)** · [Project summary](https://github.com/allengitelman/allengitelman/blob/main/projects/decision-mma.md)
+
+Previously named **OnlyFights**. This repository preserves the earlier web application and native iPhone client source snapshot. The newer Decision MMA website has a separate implementation; this repository is not a complete mirror of the current production website. The presence of iPhone source does not imply an App Store release.
 
 ## Source
 
@@ -15,7 +19,7 @@ Source snapshot recovered from Allen's working project on October 30, 2026. This
 
 Use the Node version and pnpm version in `package.json`. Run `pnpm install`, then `pnpm dev`. Runtime credentials must be configured separately and are excluded from this repository.
 
-The deployed web app is https://onlyfists-fight-lab.allengitelman.chatgpt.site/.
+The earlier web app remains at https://onlyfists-fight-lab.allengitelman.chatgpt.site/. The current product is https://decisionmma.com. Historical source paths and integration identifiers are retained for compatibility.
 
 ## Odds and prediction record
 
