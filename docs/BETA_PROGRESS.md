@@ -1,4 +1,4 @@
-# OnlyFights beta progress
+# Decision MMA beta progress
 
 Plan: docs/superpowers/plans/2026-10-30-onlyfights-beta.md
 Approved by Allen: go, October 30, 2026.
@@ -22,6 +22,6 @@ Ruling: keep real sportsbook transfer gated pending SharpSports approval and dev
 Ruling: ship source plus an additive website increment, not an unverified signed iOS app. No TestFlight build, native runtime QA, unattended refresh or social publication occurred.
 Remaining product work: physical-device verification of the embedded shared research engine; owned-domain Universal Links; operational moderation; account/provider/physical-device end-to-end validation. These prevent calling this the completed friends beta.
 
-Dependency cleanup removed only prior OnlyFights node_modules and package caches. It did not remove source or personal files. No dependency reinstall attempted on this nearly-full Mac.
+Dependency cleanup removed only prior Decision MMA node_modules and package caches. It did not remove source or personal files. No dependency reinstall attempted on this nearly-full Mac.
 
 Follow-up: added embedded shared stats research with current native picks, persisted event history, source correction auditing, and historical feed lookup after the rolling upcoming window. Website and native runtime/device verification remain unverified.

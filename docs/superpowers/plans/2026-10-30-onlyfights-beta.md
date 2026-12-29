@@ -1,4 +1,4 @@
-# OnlyFights Beta Implementation Plan
+# Decision MMA Beta Implementation Plan
 
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox syntax for tracking.
 
@@ -8,12 +8,12 @@
 
 **Tech Stack:** JavaScript, D1 SQLite, SwiftUI, URLSession, Keychain, Supabase Auth REST.
 
-**Spec:** Approved 2026-10-29 OnlyFights beta design in the conversation; the previous local copy is currently inaccessible due to filesystem hydration timeouts. Preserve it; do not overwrite it.
+**Spec:** Approved 2026-10-29 Decision MMA beta design in the conversation; the previous local copy is currently inaccessible due to filesystem hydration timeouts. Preserve it; do not overwrite it.
 
 ## Global Constraints
 
 - iPhone plus website, friends beta, Apple/email accounts. Existing website must keep working.
-- Dark OnlyFights design; winners toggle; optional methods/rounds; no invented prices or results.
+- Dark Decision MMA design; winners toggle; optional methods/rounds; no invented prices or results.
 - No automatic wager submission, social publication, purchases, or paid AI backgrounds.
 - Provider setup, native signing and physical-device validation are incomplete until evidenced.
 - Four tabs: Fight Card, Parlays, Friends, Profile.

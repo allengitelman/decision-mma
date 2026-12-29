@@ -1,4 +1,4 @@
-# OnlyFights iPhone beta
+# Decision MMA iPhone beta
 
 Native SwiftUI source is in `OnlyFights/`. It is not a signed or device-tested app yet.
 
