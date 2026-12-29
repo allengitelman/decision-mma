@@ -4,7 +4,7 @@ MMA picks, parlays, shareable fight cards and fight research.
 
 **[Visit Decision MMA](https://decisionmma.com)** · [Project summary](https://github.com/allengitelman/allengitelman/blob/main/projects/decision-mma.md)
 
-Previously named **OnlyFights**. This repository preserves the earlier web application and native iPhone client source snapshot. The newer Decision MMA website has a separate implementation; this repository is not a complete mirror of the current production website. The presence of iPhone source does not imply an App Store release.
+This repository preserves the earlier web application and native iPhone client source snapshot. The newer Decision MMA website has a separate implementation; this repository is not a complete mirror of the current production website. The presence of iPhone source does not imply an App Store release.
 
 ## Source
 
